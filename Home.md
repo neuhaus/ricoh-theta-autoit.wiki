@@ -1,0 +1,25 @@
+Welcome to the ricoh-theta-autoit wiki!
+
+## Downloads
+
+You can download the App "RICOH THETA for Windows" at https://theta360.com/de/support/download/
+This script was tested using version 01.30
+
+You can download AutoIt 3.x at http://www.autoitscript.com/site/autoit/downloads/
+This script was tested using version 3.3.12.0 (x86).
+
+## Metadata in JPEG images
+
+The Ricoh Theta camera stores metadata regarding the camera orientation in the exif data of the JPEG images.
+
+You can find more details at
+* http://like.silk.to/theta360/zenith.cgi and
+* http://xanxys.hatenablog.jp/entry/20131110/1384094832#20131110f1
+
+## Other links
+
+Turn images into photospheres using an online service at http://photo-sphere.appspot.com/﻿
+
+View your 360° panoramic images using the Valiant360 open source WebGL viewer project at http://flimshaw.github.io/Valiant360/
+
+Auto-level your images using an Android mobile App at https://play.google.com/store/apps/details?id=com.hirota41.thetaconverter
