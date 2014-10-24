@@ -18,7 +18,7 @@ You can find more details at
 
 ## Mapillary
 
-If you want to batch upload images to Mapillary.com after converting them, check out their blog post about upload scripts at http://blog.mapillary.com/technology/2014/07/21/upload-scripts.html
+If you want to batch upload images to Mapillary.com after converting them, check out their blog post about upload scripts at http://blog.mapillary.com/technology/2014/07/21/upload-scripts.html.
 Their tools repository is at https://github.com/mapillary/mapillary_tools
 
 ## Other links
