@@ -16,6 +16,11 @@ You can find more details at
 * http://like.silk.to/theta360/zenith.cgi and
 * http://xanxys.hatenablog.jp/entry/20131110/1384094832#20131110f1
 
+## Mapillary
+
+If you want to batch upload images to Mapillary.com after converting them, check out their blog post about upload scripts at http://blog.mapillary.com/technology/2014/07/21/upload-scripts.html
+Their tools repository is at https://github.com/mapillary/mapillary_tools
+
 ## Other links
 
 Turn images into photospheres using an online service at http://photo-sphere.appspot.com/﻿
