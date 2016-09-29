@@ -2,7 +2,7 @@ Welcome to the ricoh-theta-autoit wiki!
 
 ## Downloads
 
-You can download the App "RICOH THETA for Windows" at https://theta360.com/de/support/download/
+You can download the App "RICOH THETA for Windows" at https://theta360.com/en/support/download/
 This script was tested using version 2.1.4
 
 You can download AutoIt 3.x at http://www.autoitscript.com/site/autoit/downloads/
@@ -23,9 +23,11 @@ Their tools repository is at https://github.com/mapillary/mapillary_tools
 
 ## Other links
 
-Turn images into photo spheres using an online service at http://photo-sphere.appspot.com/﻿
+Turn images into photo spheres using an online service at http://photo-sphere.appspot.com/﻿ (broken as of 2016-09)
 
 View your 360° panoramic images using the Valiant360 open source WebGL viewer project at http://flimshaw.github.io/Valiant360/
+
+Google also offers a project called [VR view](https://developers.google.com/vr/concepts/vrview) for a lot of platforms including iOS and Android; it's also [on github](https://github.com/google/vrview).
 
 Auto-level your images using the "[Theta Converter](https://play.google.com/store/apps/details?id=com.hirota41.thetaconverter)" Android App. 
 
